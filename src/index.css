@@ -1,0 +1,67 @@
+/* ─── Tailwind CSS directives ───────────────────────────────────────────────
+   These three lines load Tailwind's base reset, component classes, and
+   utility classes. They MUST be at the very top of this file.           */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Global base styles ────────────────────────────────────────────────── */
+:root {
+  --sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Body reset ─────────────────────────────────────────────────────────── */
+body {
+  margin: 0;
+  background: #0f172a;
+}
+
+/* ─── Root container ─────────────────────────────────────────────────────── */
+#root {
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Accessibility: focus-visible rings ────────────────────────────────────
+   Tailwind removes all browser focus outlines by default (outline: none).
+   We add them back ONLY for keyboard navigation (:focus-visible).
+   Mouse clicks do NOT trigger :focus-visible, so no ugly outlines on click.
+   This is the correct modern approach — never remove focus styles entirely. */
+:focus-visible {
+  outline: 2px solid #f59e0b;   /* amber-500 — matches brand color */
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ─── Smooth scrolling ───────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── Selection color ────────────────────────────────────────────────────── */
+::selection {
+  background: rgba(245, 158, 11, 0.3);
+  color: #ffffff;
+}
+
+/* ─── Scrollbar styling (Webkit) ─────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}

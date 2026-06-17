@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ── Primary SEO ──────────────────────────────────────────────────── -->
+    <title>Solar — Clean Energy for Homes & Businesses</title>
+    <meta
+      name="description"
+      content="Solar delivers premium solar panels, battery storage, and smart energy monitoring. Cut your electricity bill by up to 90%. Free quote in 24 hours."
+    />
+    <meta name="keywords" content="solar panels, solar energy, home solar, battery storage, renewable energy, clean energy" />
+    <meta name="author" content="Solar Energy Co." />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- ── Open Graph (Facebook / LinkedIn previews) ────────────────────── -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:title"       content="Solar — Clean Energy for Homes & Businesses" />
+    <meta property="og:description" content="Premium solar solutions cutting electricity bills by up to 90%. Free consultation & quote." />
+    <meta property="og:site_name"   content="Solar" />
+    <meta property="og:locale"      content="en_US" />
+
+    <!-- ── Twitter Card ─────────────────────────────────────────────────── -->
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content="Solar — Clean Energy for Homes & Businesses" />
+    <meta name="twitter:description" content="Premium solar solutions cutting electricity bills by up to 90%." />
+
+    <!-- ── Robots ───────────────────────────────────────────────────────── -->
+    <meta name="robots" content="index, follow" />
+
+    <!-- ── Favicon ──────────────────────────────────────────────────────── -->
+    <!--
+      Using an inline SVG data URI as the favicon — no file needed.
+      This renders a ⚡ bolt on a dark background in the browser tab.
+      Replace with a real .ico file in production.
+    -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><text y='.9em' font-size='80' x='10'>⚡</text></svg>"
+    />
+
+    <!-- ── Inter font — Google Fonts with performance best practices ─────
+         display=swap: shows system font immediately, swaps to Inter when loaded.
+         preconnect: opens the connection to fonts.googleapis.com early
+                     (reduces latency on the font request).
+         crossorigin: required for preconnect to fonts.gstatic.com          -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--
+      Skip-to-content link — accessibility best practice.
+      Screen readers and keyboard users can jump past the Navbar
+      directly to the main content. Visually hidden until focused.
+    -->
+    <a
+      href="#main-content"
+      style="
+        position: absolute;
+        top: -100px;
+        left: 0;
+        padding: 12px 20px;
+        background: #f59e0b;
+        color: #0f172a;
+        font-weight: 700;
+        font-size: 14px;
+        text-decoration: none;
+        border-radius: 0 0 8px 0;
+        z-index: 99999;
+        transition: top 0.2s;
+      "
+      onfocus="this.style.top='0'"
+      onblur="this.style.top='-100px'"
+    >
+      Skip to main content
+    </a>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
